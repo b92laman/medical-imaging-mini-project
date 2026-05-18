@@ -19,6 +19,7 @@ This project demonstrates a basic medical imaging workflow commonly used in bioi
 
 ## 📁 Project Structure
 
+```text
 miniproyecto/
 │
 ├── data/
@@ -32,7 +33,7 @@ miniproyecto/
 ├── main.py
 ├── requirements.txt
 └── README.md
-
+```
 ---
 
 ## 🚀 How to Run
