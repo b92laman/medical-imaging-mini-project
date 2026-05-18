@@ -95,4 +95,4 @@ This project was created for learning purposes in medical image processing. It p
 
 ## ✍️ Author
 
-Biomedical / Bioinformatics student project
+Nerea Lázaro
